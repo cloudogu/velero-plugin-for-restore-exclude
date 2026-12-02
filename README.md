@@ -43,4 +43,4 @@ Your request must be sent within three years from the date you received the soft
 for the product, including the components or binaries that are the subject of your request.
 
 ---
-MADE WITH :heart:&nbsp;FOR DEV ADDICTS. [Legal notice / Imprint](https://cloudogu.com/en/imprint/?mtm_campaign=ecosystem&mtm_kwd=imprint&mtm_source=github&mtm_medium=link)
+MADE WITH :heart:&nbsp;FOR DEV ADDICTS. [Legal notice / Imprint](https://cloudogu.com/rechtliches/impressum)
